@@ -1,9 +1,9 @@
 cask "neovim-nightly" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.14.0-dev-63-g692c6f8ffc"
-  sha256 arm:   "501caf2e622f62844d13e7535fa43cb2c558cdca4bb0221493bbaeb7228ced7b",
-         intel: "3e73d6f64a86a3104c795213d16a54c87662d2d209d10a9ee74a322badda2e93"
+  version "0.14.0-dev-76-g0c941b0332"
+  sha256 arm:   "1161b45e1fc23623c1aec5c8174e36f1eb6fb5480aff2afad6d4782c79867fc4",
+         intel: "914b4f501603c8dedaf18ad0bb0ebb0688e31d10dd7c8673375606fb48953993"
 
   # Neovim deletes and recreates its `nightly` release every night, so the files
   # behind its download URLs change daily and cannot be pinned to a checksum.
